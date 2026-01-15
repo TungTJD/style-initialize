@@ -1,0 +1,72 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; // 确保 padding 和 border 包含在元素尺寸内
+}
+
+// 移除默认边距
+body,
+h1, h2, h3, h4, h5, h6,
+p, blockquote, pre,
+dl, dd, ol, ul,
+figure,
+hr,
+fieldset, legend {
+  margin: 0;
+  padding: 0;
+}
+
+// 移除列表样式
+ol, ul {
+  list-style: none;
+}
+
+// 移除链接默认样式
+a {
+  color: @text-color-link;
+  text-decoration: none;
+  background-color: transparent;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+}
+
+// 简化媒体元素
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+// 继承字体
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+// 移除按钮默认样式
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+
+  &:disabled {
+    cursor: not-allowed;
+  }
+}
+
+// 简化表格
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
